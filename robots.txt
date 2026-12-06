@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://nexorastudio001.github.io/nexora-blocks/sitemap.xml
